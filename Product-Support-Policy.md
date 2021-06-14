@@ -23,13 +23,17 @@ For 24 months feature release support period, it breaks down into **Service** an
 | Service | 12 months | New features and regular bug fixes |
 | Maintenance | 12 months | Critical and security bug fixes |
 
+The actual duration of each feature release may varies depending on the actual development plan. Here is the support period for the recent feature release versions:
+
+![Support policy for recent versions](https://raw.githubusercontent.com/azure-rtos/threadx/master/docs/support-policy-example.png)
+
 Users are recommended starting a new project using release in "Service" period.
 
 Users are encouraged to upgrade all projects to a newer Azure RTOS release before the support period finishes.
 
 For particular cases users cannot upgrade the projects, security / critical bug fixes can be applied to it with communication with Microsoft.
 
-Pre-release version (public preview, pre-release etc) or feature marked as “Preview” are not covered by any support period.
+Pre-release version (public preview, pre-release and etc.,) or feature marked as "Preview" are not covered by any support period.
 
 For prior releases to v6. The support is covered by ExpressLogic support contract.
 
