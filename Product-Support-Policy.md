@@ -1,6 +1,6 @@
 # Azure RTOS Product Support Policy
 
-*Last updated: 2021-6-14*
+*Last updated: 2021-9-14*
 
 This document applies for Azure RTOS components in [https://github.com/azure-rtos](https://github.com/azure-rtos) including ThreadX, NetX & NetX Duo, FileX, GUIX, USBX and LevelX.
 
