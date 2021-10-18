@@ -25,7 +25,7 @@ For 24 months feature release support period, it breaks down into **Service** an
 
 The actual duration of each feature release may varies depending on the actual development plan. Here is the support period for the recent feature release versions:
 
-![Support policy for recent versions](https://raw.githubusercontent.com/azure-rtos/threadx/master/docs/support-policy-example.png)
+![Support policy for recent versions](https://github.com/likidu/azure-rtos-docs/raw/master/docs/image/azrtos-releases.png)
 
 Users are recommended starting a new project using release in "Service" period.
 
