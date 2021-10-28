@@ -20,7 +20,7 @@ The entire life cycle of a certain feature release (e.g. v6.1.x) can be broken d
 
 | **Period** | **Duration** | **Definition** |
 | --- | --- | --- |
-| Service | Various depending on the development plan | New features and regular bug fixes |
+| Service | Subject to the actual development plan | New features and regular bug fixes |
 | Maintenance (LTS) | 24 months after next feature release published | Critical and security bug fixes |
 
 ### Example
